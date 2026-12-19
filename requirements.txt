@@ -1,0 +1,4 @@
+desilofhe==1.13.0
+numpy
+scipy
+scikit-learn
