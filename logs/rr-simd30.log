@@ -1,0 +1,121 @@
+
+========================================
+  SIMD CKKS — Anahtar Kurulum
+========================================
+  p (modul)           : 32  (guvenli aralik: (-16, +16))
+  bits                : 5
+  depth               : 23
+  Ring boyutu (n)     : 65536
+  Slot sayisi         : 32768
+  Carpim derinligi    : 23
+  Key uretimi         : 944.43 ms
+  Bootstrap key       : 11859.74 ms
+  Baglam uretimi      : 373.38 ms
+  FBTS kurulumu       : 10039.79 ms
+  Rotasyon anahtari   : 1355.08 ms
+  Toplam kurulum      : 24572.41 ms
+
+  Plaintext logitler (dogrulama):
+    Ornek 1: logit=-4.3292  [OK]  pred=0
+    Ornek 2: logit=3.5396  [OK]  pred=1
+    Ornek 3: logit=-11.1618  [OK]  pred=0
+    Ornek 4: logit=-4.3519  [OK]  pred=0
+    Ornek 5: logit=-5.6923  [OK]  pred=0
+    Ornek 6: logit=2.8185  [OK]  pred=1
+    Ornek 7: logit=-2.5971  [OK]  pred=0
+    Ornek 8: logit=-7.1113  [OK]  pred=0
+    Ornek 9: logit=-6.4881  [OK]  pred=0
+    Ornek 10: logit=-3.4672  [OK]  pred=0
+    Ornek 11: logit=-5.7414  [OK]  pred=0
+    Ornek 12: logit=3.1808  [OK]  pred=1
+    Ornek 13: logit=3.5597  [OK]  pred=1
+    Ornek 14: logit=3.2321  [OK]  pred=1
+    Ornek 15: logit=4.4704  [OK]  pred=1
+    Ornek 16: logit=-4.0351  [OK]  pred=0
+    Ornek 17: logit=-7.3521  [OK]  pred=0
+    Ornek 18: logit=-3.5580  [OK]  pred=0
+    Ornek 19: logit=-3.8473  [OK]  pred=0
+    Ornek 20: logit=-7.5780  [OK]  pred=0
+    Ornek 21: logit=3.4514  [OK]  pred=1
+    Ornek 22: logit=-5.1929  [OK]  pred=0
+    Ornek 23: logit=3.2168  [OK]  pred=1
+    Ornek 24: logit=-7.3759  [OK]  pred=0
+    Ornek 25: logit=-7.0870  [OK]  pred=0
+    Ornek 26: logit=-7.2297  [OK]  pred=0
+    Ornek 27: logit=-8.1397  [OK]  pred=0
+    Ornek 28: logit=-7.4799  [OK]  pred=0
+    Ornek 29: logit=2.7764  [OK]  pred=1
+    Ornek 30: logit=3.0581  [OK]  pred=1
+
+========================================
+  SIMD Batch Sifreli Cikarim
+  Strateji: ct_feat[j][slot_i] = ornek_i ozellik_j
+  30 ornek PARALEL, 1 bootstrap
+========================================
+
+[1] SIMD Batch Sifreleme   : 664.95 ms  (4 ct, 30 ornek paralel)
+[2] SIMD EvalMult+Add      : 298.20 ms  (tum ornekler paralel)
+[3] Bias ekleme (SIMD)     : 4.27 ms  (Level: 1)
+[4] Level hizalama         : 0.12 ms  (Level: 21/21)
+[5] EvalFuncBootstrap(SIMD): 24777.57 ms  (1 kez, 30 ornek paralel)
+[6] Sifre cozme (tek)      : 66.83 ms
+
+========================================
+  Sonuclar  (slot[i] = ornek i)
+========================================
+  Ornek 1: logit=-4.3292  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 2: logit=3.5396  FHE=1.000000  pred=1  gercek=1  [OK]  [pt-uyum]
+  Ornek 3: logit=-11.1618  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 4: logit=-4.3519  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 5: logit=-5.6923  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 6: logit=2.8185  FHE=1.000000  pred=1  gercek=1  [OK]  [pt-uyum]
+  Ornek 7: logit=-2.5971  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 8: logit=-7.1113  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 9: logit=-6.4881  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 10: logit=-3.4672  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 11: logit=-5.7414  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 12: logit=3.1808  FHE=1.000000  pred=1  gercek=1  [OK]  [pt-uyum]
+  Ornek 13: logit=3.5597  FHE=1.000000  pred=1  gercek=1  [OK]  [pt-uyum]
+  Ornek 14: logit=3.2321  FHE=1.000000  pred=1  gercek=1  [OK]  [pt-uyum]
+  Ornek 15: logit=4.4704  FHE=1.000000  pred=1  gercek=1  [OK]  [pt-uyum]
+  Ornek 16: logit=-4.0351  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 17: logit=-7.3521  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 18: logit=-3.5580  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 19: logit=-3.8473  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 20: logit=-7.5780  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 21: logit=3.4514  FHE=1.000000  pred=1  gercek=1  [OK]  [pt-uyum]
+  Ornek 22: logit=-5.1929  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 23: logit=3.2168  FHE=1.000000  pred=1  gercek=1  [OK]  [pt-uyum]
+  Ornek 24: logit=-7.3759  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 25: logit=-7.0870  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 26: logit=-7.2297  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 27: logit=-8.1397  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 28: logit=-7.4799  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 29: logit=2.7764  FHE=1.000000  pred=1  gercek=1  [OK]  [pt-uyum]
+  Ornek 30: logit=3.0581  FHE=1.000000  pred=1  gercek=1  [OK]  [pt-uyum]
+
+========================================
+  HESAPLAMA PROFILI  (SIMD, 30 ornek)
+========================================
+  Anahtar kurulum (toplam) : 24572.41 ms
+    -- Key uretimi         : 944.43 ms
+    -- Bootstrap key       : 11859.74 ms
+    -- Baglam uretimi      : 373.38 ms
+    -- FBTS kurulumu       : 10039.79 ms
+    -- Rotasyon anahtari   : 1355.08 ms
+  --------------------------------
+  Sifreli cikarim (toplam) : 25811.94 ms
+    -- SIMD Sifreleme      : 664.95 ms  (4 ct)
+    -- SIMD EvalMult+Add   : 298.20 ms
+    -- Bias ekleme         : 4.27 ms
+    -- Level hizalama      : 0.12 ms
+    -- EvalFuncBootstrap   : 24777.57 ms  (1 kez, 30 paralel)
+    -- Sifre cozme         : 66.83 ms
+  --------------------------------
+  Ornek basi amortize      : 860.40 ms
+  Bootstrap orani          : 95.99 %
+  ================================
+  SONUC (gercek etikete gore): 30/30  Dogruluk: 100.00 %
+  FHE ile duz metin tahmini uyumu: 30/30
+========================================
+

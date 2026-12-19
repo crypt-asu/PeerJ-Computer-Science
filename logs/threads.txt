@@ -1,0 +1,3 @@
+OMP_NUM_THREADS=[]
+252
+Cpus_allowed_list:	0-251

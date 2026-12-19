@@ -1,0 +1,71 @@
+
+========================================
+  SIMD CKKS — Anahtar Kurulum
+========================================
+  p (modul)           : 32  (guvenli aralik: (-16, +16))
+  bits                : 5
+  depth               : 23
+  Ring boyutu (n)     : 8192
+  Slot sayisi         : 4096
+  Carpim derinligi    : 23
+  Key uretimi         : 227.08 ms
+  Bootstrap key       : 851.74 ms
+  Baglam uretimi      : 45.07 ms
+  FBTS kurulumu       : 2312.98 ms
+  Rotasyon anahtari   : 174.34 ms
+  Toplam kurulum      : 3611.21 ms
+
+  Plaintext logitler (dogrulama):
+    Ornek 1: logit=-4.3283  [OK]  pred=0
+    Ornek 2: logit=3.5417  [OK]  pred=1
+    Ornek 3: logit=-11.1625  [OK]  pred=0
+    Ornek 4: logit=-4.3528  [OK]  pred=0
+    Ornek 5: logit=-5.6910  [OK]  pred=0
+
+========================================
+  SIMD Batch Sifreli Cikarim
+  Strateji: ct_feat[j][slot_i] = ornek_i ozellik_j
+  5 ornek PARALEL, 1 bootstrap
+========================================
+
+[1] SIMD Batch Sifreleme   : 77.53 ms  (4 ct, 5 ornek paralel)
+[2] SIMD EvalMult+Add      : 37.61 ms  (tum ornekler paralel)
+[3] Bias ekleme (SIMD)     : 0.48 ms  (Level: 1)
+[4] Level hizalama         : 0.08 ms  (Level: 21/21)
+[5] EvalFuncBootstrap(SIMD): 3645.25 ms  (1 kez, 5 ornek paralel)
+[6] Sifre cozme (tek)      : 23.83 ms
+
+========================================
+  Sonuclar  (slot[i] = ornek i)
+========================================
+  Ornek 1: logit=-4.3283  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 2: logit=3.5417  FHE=1.000000  pred=1  gercek=1  [OK]  [pt-uyum]
+  Ornek 3: logit=-11.1625  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 4: logit=-4.3528  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+  Ornek 5: logit=-5.6910  FHE=0.000000  pred=0  gercek=0  [OK]  [pt-uyum]
+
+========================================
+  HESAPLAMA PROFILI  (SIMD, 5 ornek)
+========================================
+  Anahtar kurulum (toplam) : 3611.21 ms
+    -- Key uretimi         : 227.08 ms
+    -- Bootstrap key       : 851.74 ms
+    -- Baglam uretimi      : 45.07 ms
+    -- FBTS kurulumu       : 2312.98 ms
+    -- Rotasyon anahtari   : 174.34 ms
+  --------------------------------
+  Sifreli cikarim (toplam) : 3784.77 ms
+    -- SIMD Sifreleme      : 77.53 ms  (4 ct)
+    -- SIMD EvalMult+Add   : 37.61 ms
+    -- Bias ekleme         : 0.48 ms
+    -- Level hizalama      : 0.08 ms
+    -- EvalFuncBootstrap   : 3645.25 ms  (1 kez, 5 paralel)
+    -- Sifre cozme         : 23.83 ms
+  --------------------------------
+  Ornek basi amortize      : 756.95 ms
+  Bootstrap orani          : 96.31 %
+  ================================
+  SONUC (gercek etikete gore): 5/5  Dogruluk: 100.00 %
+  FHE ile duz metin tahmini uyumu: 5/5
+========================================
+

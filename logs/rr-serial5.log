@@ -1,0 +1,137 @@
+
+========================================
+  Anahtar Kurulum
+========================================
+  p (modul)           : 32  (guvenli aralik: (-16, +16))
+  bits                : 5
+  depth               : 23
+  Ring boyutu (n)     : 8192
+  Slot sayisi         : 4096
+  Carpim derinligi    : 23
+  Key uretimi         : 258.45 ms
+  Bootstrap key       : 823.73 ms
+  Baglam uretimi      : 45.24 ms
+  FBTS kurulumu       : 2194.42 ms
+  Rotasyon anahtari   : 171.24 ms
+  Toplam kurulum      : 3493.08 ms
+
+========================================
+  Sifreli Cikarim  (5 ornek)
+========================================
+
+--- Ornek 1/5 ---
+  Ozellikler     : [0.311, -0.592, 0.535, 0.001]
+  Gercek sinif   : 0
+  Plaintext logit: -4.3283  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 16.07 ms
+  [2] EvalMult+Rescale : 4.79 ms
+  [3] Rotasyon toplami : 80.36 ms
+  [4] Bias ekleme      : 0.68 ms  (Level: 1)
+  [5] Level hizalama   : 0.17 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 3520.50 ms
+  [7] Sifre cozme      : 22.70 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 3645.50 ms
+
+--- Ornek 2/5 ---
+  Ozellikler     : [-0.174, 1.710, -1.170, -1.184]
+  Gercek sinif   : 1
+  Plaintext logit: 3.5417  [aralik OK]
+  Plaintext pred : 1
+  [1] Sifreleme        : 17.17 ms
+  [2] EvalMult+Rescale : 3.68 ms
+  [3] Rotasyon toplami : 62.50 ms
+  [4] Bias ekleme      : 0.53 ms  (Level: 1)
+  [5] Level hizalama   : 0.08 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 3347.94 ms
+  [7] Sifre cozme      : 23.60 ms
+  --------------------------------
+  FHE ham deger   : 1.000000
+  FHE tahmin      : 1  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 3455.69 ms
+
+--- Ornek 3/5 ---
+  Ozellikler     : [2.250, -1.053, 1.786, 1.449]
+  Gercek sinif   : 0
+  Plaintext logit: -11.1625  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 27.71 ms
+  [2] EvalMult+Rescale : 4.78 ms
+  [3] Rotasyon toplami : 70.07 ms
+  [4] Bias ekleme      : 0.44 ms  (Level: 1)
+  [5] Level hizalama   : 0.08 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 3464.41 ms
+  [7] Sifre cozme      : 23.76 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 3591.45 ms
+
+--- Ornek 4/5 ---
+  Ozellikler     : [0.190, -0.362, 0.422, 0.396]
+  Gercek sinif   : 0
+  Plaintext logit: -4.3528  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 19.29 ms
+  [2] EvalMult+Rescale : 3.87 ms
+  [3] Rotasyon toplami : 76.30 ms
+  [4] Bias ekleme      : 0.51 ms  (Level: 1)
+  [5] Level hizalama   : 0.08 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 3823.81 ms
+  [7] Sifre cozme      : 23.24 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 3947.33 ms
+
+--- Ornek 5/5 ---
+  Ozellikler     : [1.159, -0.592, 0.592, 0.264]
+  Gercek sinif   : 0
+  Plaintext logit: -5.6910  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 17.76 ms
+  [2] EvalMult+Rescale : 6.25 ms
+  [3] Rotasyon toplami : 87.92 ms
+  [4] Bias ekleme      : 0.50 ms  (Level: 1)
+  [5] Level hizalama   : 0.08 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 3668.81 ms
+  [7] Sifre cozme      : 24.20 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 3805.74 ms
+
+========================================
+  HESAPLAMA PROFILI  (5 ornek toplam)
+========================================
+  Anahtar kurulum (toplam) : 3493.08 ms
+    -- Key uretimi         : 258.45 ms
+    -- Bootstrap key       : 823.73 ms
+    -- Baglam uretimi      : 45.24 ms
+    -- FBTS kurulumu       : 2194.42 ms
+    -- Rotasyon anahtari   : 171.24 ms
+  --------------------------------
+  Sifreli cikarim (toplam) : 18445.71 ms
+    -- Sifreleme           : 97.99 ms
+    -- EvalMult + Rescale  : 23.37 ms
+    -- Rotasyon toplami    : 377.16 ms
+    -- Bias ekleme         : 2.65 ms
+    -- Level hizalama      : 0.49 ms
+    -- EvalFuncBootstrap   : 17825.49 ms
+    -- Sifre cozme         : 117.50 ms
+  --------------------------------
+  Ornek basi ortalama      : 3689.14 ms
+  Bootstrap orani          : 96.64 %
+  ================================
+  SONUC (gercek etikete gore): 5/5  Dogruluk: 100.00 %
+  FHE ile duz metin tahmini uyumu: 5/5
+========================================
+

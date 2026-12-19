@@ -1,0 +1,58 @@
+sklearn LogisticRegression, test_size=0.2, random_state=42
+tum 150 ornek: min z=-11.1619 max z=5.5610 max|z|=11.1619 min|z|=1.3525
+30 test ornegi: min z=-11.1619 max z=4.4704 max|z|=11.1619 min|z|=2.5971
+5 ilk test ornegi (makaledeki): max|z|=11.1619
+
+OLCEK s icin bootstrap girdisi max|z|/s (tum 150 ornek) ve 30 test:
+  s= 8: 150 ornek max|z/s|=1.3952  30 test max|z/s|=1.3952  <=1: False
+  s=10: 150 ornek max|z/s|=1.1162  30 test max|z/s|=1.1162  <=1: False
+  s=12: 150 ornek max|z/s|=0.9302  30 test max|z/s|=0.9302  <=1: True
+  s=16: 150 ornek max|z/s|=0.6976  30 test max|z/s|=0.6976  <=1: True
+  s=20: 150 ornek max|z/s|=0.5581  30 test max|z/s|=0.5581  <=1: True
+  s=24: 150 ornek max|z/s|=0.4651  30 test max|z/s|=0.4651  <=1: True
+  s=32: 150 ornek max|z/s|=0.3488  30 test max|z/s|=0.3488  <=1: True
+
+DERECE d ve OLCEK s icin duz metin polinomu, 150 ornek: yanlis sinif sayisi (yuvarla+kirp), p(z/s) ile 1[z>0] farki
+ d   s   yanlis  max|p-0.5| marj(min over samples of |p-0.5|)  p(0)
+ 3  10    0    0.369916              0.130084   0.500000
+ 3  20    0    0.401256              0.098744   0.500000
+ 3  40    0    0.450502              0.049498   0.500000
+ 5  10    0    0.644088              0.288679   0.500000
+ 5  20    0    0.351642              0.148358   0.500000
+ 5  40    0    0.425313              0.074687   0.500000
+ 7  10    1    1.262843              0.373713   0.500000
+ 7  20    0    0.303247              0.196753   0.500000
+ 7  40    0    0.400353              0.099647   0.500000
+ 9  10    0    2.635169              0.418353   0.500000
+ 9  20    0    0.256274              0.243726   0.500000
+ 9  40    0    0.375607              0.124393   0.500000
+11  10    1    5.719263              0.420098   0.500000
+11  20    0    0.210989              0.289011   0.500000
+11  40    0    0.351096              0.148904   0.500000
+15  10    1    29.033238              0.421599   0.500000
+15  20    0    0.142051              0.373465   0.500000
+15  40    0    0.302909              0.197091   0.500000
+19  10    1    157.021654              0.422331   0.500000
+19  20    0    0.141693              0.422340   0.500000
+19  40    0    0.256080              0.243920   0.500000
+23  10    1    884.189071              0.422719   0.500000
+23  20    0    0.139892              0.423052   0.500000
+23  40    0    0.210900              0.289100   0.500000
+31  10    1    30261.580269              0.435038   0.500000
+31  20    0    0.127844              0.423142   0.500000
+31  40    0    0.141366              0.373405   0.500000
+
+Duz metin grid taramasi: z in [-20,20], 0.05 adim; yanlis sinif (esik 0.5: p>0.5) s=20
+ d= 7: 0 yanlis nokta (801 nokta); ilk/son: None
+ d=11: 0 yanlis nokta (801 nokta); ilk/son: None
+ d=15: 0 yanlis nokta (801 nokta); ilk/son: None
+ d=19: 0 yanlis nokta (801 nokta); ilk/son: None
+ d=23: 0 yanlis nokta (801 nokta); ilk/son: None
+
+Gercek sifreli seviye tuketimi (desilofhe 1.13.0, evaluate_chebyshev_polynomial); max_level=26
+ d= 7: giris seviye 26 -> cikis seviye 22 (tuketilen 4)
+ d=11: giris seviye 26 -> cikis seviye 21 (tuketilen 5)
+ d=15: giris seviye 26 -> cikis seviye 21 (tuketilen 5)
+ d=19: giris seviye 26 -> cikis seviye 20 (tuketilen 6)
+ d=23: giris seviye 26 -> cikis seviye 20 (tuketilen 6)
+ d=31: giris seviye 26 -> cikis seviye 20 (tuketilen 6)

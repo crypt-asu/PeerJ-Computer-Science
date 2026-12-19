@@ -1,0 +1,587 @@
+
+========================================
+  Anahtar Kurulum
+========================================
+  p (modul)           : 32  (guvenli aralik: (-16, +16))
+  bits                : 5
+  depth               : 23
+  Ring boyutu (n)     : 65536
+  Slot sayisi         : 32768
+  Carpim derinligi    : 23
+  Key uretimi         : 931.32 ms
+  Bootstrap key       : 11681.41 ms
+  Baglam uretimi      : 386.74 ms
+  FBTS kurulumu       : 10498.23 ms
+  Rotasyon anahtari   : 1390.03 ms
+  Toplam kurulum      : 24887.73 ms
+
+========================================
+  Sifreli Cikarim  (30 ornek)
+========================================
+
+--- Ornek 1/30 ---
+  Ozellikler     : [0.311, -0.592, 0.535, 0.001]
+  Gercek sinif   : 0
+  Plaintext logit: -4.3292  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 146.34 ms
+  [2] EvalMult+Rescale : 40.43 ms
+  [3] Rotasyon toplami : 564.44 ms
+  [4] Bias ekleme      : 3.75 ms  (Level: 1)
+  [5] Level hizalama   : 0.14 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 25430.43 ms
+  [7] Sifre cozme      : 45.60 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 26231.41 ms
+
+--- Ornek 2/30 ---
+  Ozellikler     : [-0.174, 1.710, -1.170, -1.184]
+  Gercek sinif   : 1
+  Plaintext logit: 3.5396  [aralik OK]
+  Plaintext pred : 1
+  [1] Sifreleme        : 144.60 ms
+  [2] EvalMult+Rescale : 43.00 ms
+  [3] Rotasyon toplami : 602.05 ms
+  [4] Bias ekleme      : 3.57 ms  (Level: 1)
+  [5] Level hizalama   : 0.13 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 26700.47 ms
+  [7] Sifre cozme      : 40.74 ms
+  --------------------------------
+  FHE ham deger   : 1.000000
+  FHE tahmin      : 1  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 27534.84 ms
+
+--- Ornek 3/30 ---
+  Ozellikler     : [2.250, -1.053, 1.786, 1.449]
+  Gercek sinif   : 0
+  Plaintext logit: -11.1618  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 154.39 ms
+  [2] EvalMult+Rescale : 46.89 ms
+  [3] Rotasyon toplami : 636.68 ms
+  [4] Bias ekleme      : 3.91 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 25802.58 ms
+  [7] Sifre cozme      : 46.50 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 26691.35 ms
+
+--- Ornek 4/30 ---
+  Ozellikler     : [0.190, -0.362, 0.422, 0.396]
+  Gercek sinif   : 0
+  Plaintext logit: -4.3519  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 148.88 ms
+  [2] EvalMult+Rescale : 47.01 ms
+  [3] Rotasyon toplami : 659.96 ms
+  [4] Bias ekleme      : 4.27 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 26209.95 ms
+  [7] Sifre cozme      : 43.77 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 27114.25 ms
+
+--- Ornek 5/30 ---
+  Ozellikler     : [1.159, -0.592, 0.592, 0.264]
+  Gercek sinif   : 0
+  Plaintext logit: -5.6923  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 152.12 ms
+  [2] EvalMult+Rescale : 47.56 ms
+  [3] Rotasyon toplami : 638.43 ms
+  [4] Bias ekleme      : 3.99 ms  (Level: 1)
+  [5] Level hizalama   : 0.11 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 26088.20 ms
+  [7] Sifre cozme      : 47.79 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 26978.54 ms
+
+--- Ornek 6/30 ---
+  Ozellikler     : [-0.537, 0.789, -1.283, -1.052]
+  Gercek sinif   : 1
+  Plaintext logit: 2.8185  [aralik OK]
+  Plaintext pred : 1
+  [1] Sifreleme        : 150.25 ms
+  [2] EvalMult+Rescale : 48.21 ms
+  [3] Rotasyon toplami : 630.60 ms
+  [4] Bias ekleme      : 4.09 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 25035.75 ms
+  [7] Sifre cozme      : 61.12 ms
+  --------------------------------
+  FHE ham deger   : 1.000000
+  FHE tahmin      : 1  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 25930.47 ms
+
+--- Ornek 7/30 ---
+  Ozellikler     : [-0.295, -0.362, -0.090, 0.133]
+  Gercek sinif   : 0
+  Plaintext logit: -2.5971  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 160.73 ms
+  [2] EvalMult+Rescale : 45.47 ms
+  [3] Rotasyon toplami : 732.88 ms
+  [4] Bias ekleme      : 4.67 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 27470.72 ms
+  [7] Sifre cozme      : 45.31 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 28460.27 ms
+
+--- Ornek 8/30 ---
+  Ozellikler     : [1.280, 0.098, 0.763, 1.449]
+  Gercek sinif   : 0
+  Plaintext logit: -7.1113  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 155.29 ms
+  [2] EvalMult+Rescale : 43.86 ms
+  [3] Rotasyon toplami : 612.04 ms
+  [4] Bias ekleme      : 3.64 ms  (Level: 1)
+  [5] Level hizalama   : 0.13 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 26622.24 ms
+  [7] Sifre cozme      : 43.66 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 27481.17 ms
+
+--- Ornek 9/30 ---
+  Ozellikler     : [0.432, -1.974, 0.422, 0.396]
+  Gercek sinif   : 0
+  Plaintext logit: -6.4881  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 146.68 ms
+  [2] EvalMult+Rescale : 48.34 ms
+  [3] Rotasyon toplami : 622.99 ms
+  [4] Bias ekleme      : 3.98 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 26089.97 ms
+  [7] Sifre cozme      : 44.90 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 26957.28 ms
+
+--- Ornek 10/30 ---
+  Ozellikler     : [-0.052, -0.823, 0.081, 0.001]
+  Gercek sinif   : 0
+  Plaintext logit: -3.4672  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 148.97 ms
+  [2] EvalMult+Rescale : 45.68 ms
+  [3] Rotasyon toplami : 622.87 ms
+  [4] Bias ekleme      : 4.52 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 24202.81 ms
+  [7] Sifre cozme      : 41.73 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 25067.01 ms
+
+--- Ornek 11/30 ---
+  Ozellikler     : [0.796, 0.328, 0.763, 1.054]
+  Gercek sinif   : 0
+  Plaintext logit: -5.7414  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 160.27 ms
+  [2] EvalMult+Rescale : 41.87 ms
+  [3] Rotasyon toplami : 597.73 ms
+  [4] Bias ekleme      : 3.91 ms  (Level: 1)
+  [5] Level hizalama   : 0.13 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 26045.65 ms
+  [7] Sifre cozme      : 37.05 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 26886.91 ms
+
+--- Ornek 12/30 ---
+  Ozellikler     : [-1.264, -0.132, -1.340, -1.447]
+  Gercek sinif   : 1
+  Plaintext logit: 3.1808  [aralik OK]
+  Plaintext pred : 1
+  [1] Sifreleme        : 153.35 ms
+  [2] EvalMult+Rescale : 43.60 ms
+  [3] Rotasyon toplami : 575.35 ms
+  [4] Bias ekleme      : 3.84 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 23767.52 ms
+  [7] Sifre cozme      : 40.93 ms
+  --------------------------------
+  FHE ham deger   : 1.000000
+  FHE tahmin      : 1  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 24585.01 ms
+
+--- Ornek 13/30 ---
+  Ozellikler     : [-0.416, 1.019, -1.397, -1.315]
+  Gercek sinif   : 1
+  Plaintext logit: 3.5597  [aralik OK]
+  Plaintext pred : 1
+  [1] Sifreleme        : 147.98 ms
+  [2] EvalMult+Rescale : 44.50 ms
+  [3] Rotasyon toplami : 575.09 ms
+  [4] Bias ekleme      : 4.10 ms  (Level: 1)
+  [5] Level hizalama   : 0.14 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 25369.66 ms
+  [7] Sifre cozme      : 44.80 ms
+  --------------------------------
+  FHE ham deger   : 1.000000
+  FHE tahmin      : 1  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 26186.58 ms
+
+--- Ornek 14/30 ---
+  Ozellikler     : [-1.143, 0.098, -1.283, -1.447]
+  Gercek sinif   : 1
+  Plaintext logit: 3.2321  [aralik OK]
+  Plaintext pred : 1
+  [1] Sifreleme        : 157.04 ms
+  [2] EvalMult+Rescale : 45.00 ms
+  [3] Rotasyon toplami : 608.42 ms
+  [4] Bias ekleme      : 3.75 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 25948.09 ms
+  [7] Sifre cozme      : 37.51 ms
+  --------------------------------
+  FHE ham deger   : 1.000000
+  FHE tahmin      : 1  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 26800.21 ms
+
+--- Ornek 15/30 ---
+  Ozellikler     : [-0.901, 1.710, -1.283, -1.184]
+  Gercek sinif   : 1
+  Plaintext logit: 4.4704  [aralik OK]
+  Plaintext pred : 1
+  [1] Sifreleme        : 151.09 ms
+  [2] EvalMult+Rescale : 32.91 ms
+  [3] Rotasyon toplami : 626.43 ms
+  [4] Bias ekleme      : 4.16 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 26964.68 ms
+  [7] Sifre cozme      : 49.26 ms
+  --------------------------------
+  FHE ham deger   : 1.000000
+  FHE tahmin      : 1  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 27828.93 ms
+
+--- Ornek 16/30 ---
+  Ozellikler     : [0.553, 0.559, 0.535, 0.527]
+  Gercek sinif   : 0
+  Plaintext logit: -4.0351  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 148.96 ms
+  [2] EvalMult+Rescale : 50.86 ms
+  [3] Rotasyon toplami : 691.50 ms
+  [4] Bias ekleme      : 4.23 ms  (Level: 1)
+  [5] Level hizalama   : 0.13 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 27156.36 ms
+  [7] Sifre cozme      : 46.43 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 28098.76 ms
+
+--- Ornek 17/30 ---
+  Ozellikler     : [0.796, -0.132, 1.161, 1.317]
+  Gercek sinif   : 0
+  Plaintext logit: -7.3521  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 144.08 ms
+  [2] EvalMult+Rescale : 43.31 ms
+  [3] Rotasyon toplami : 599.88 ms
+  [4] Bias ekleme      : 4.58 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 27367.78 ms
+  [7] Sifre cozme      : 42.61 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 28202.66 ms
+
+--- Ornek 18/30 ---
+  Ozellikler     : [-0.295, -1.283, 0.081, -0.131]
+  Gercek sinif   : 0
+  Plaintext logit: -3.5580  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 160.71 ms
+  [2] EvalMult+Rescale : 43.73 ms
+  [3] Rotasyon toplami : 646.17 ms
+  [4] Bias ekleme      : 7.04 ms  (Level: 1)
+  [5] Level hizalama   : 0.13 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 25631.21 ms
+  [7] Sifre cozme      : 43.80 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 26533.08 ms
+
+--- Ornek 19/30 ---
+  Ozellikler     : [-0.174, -0.592, 0.422, 0.133]
+  Gercek sinif   : 0
+  Plaintext logit: -3.8473  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 153.59 ms
+  [2] EvalMult+Rescale : 42.79 ms
+  [3] Rotasyon toplami : 609.95 ms
+  [4] Bias ekleme      : 5.13 ms  (Level: 1)
+  [5] Level hizalama   : 0.14 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 26542.04 ms
+  [7] Sifre cozme      : 42.71 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 27396.67 ms
+
+--- Ornek 20/30 ---
+  Ozellikler     : [0.674, -0.592, 1.047, 1.317]
+  Gercek sinif   : 0
+  Plaintext logit: -7.5780  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 145.24 ms
+  [2] EvalMult+Rescale : 42.23 ms
+  [3] Rotasyon toplami : 618.85 ms
+  [4] Bias ekleme      : 4.20 ms  (Level: 1)
+  [5] Level hizalama   : 0.13 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 24343.75 ms
+  [7] Sifre cozme      : 42.50 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 25197.20 ms
+
+--- Ornek 21/30 ---
+  Ozellikler     : [-1.385, 0.328, -1.227, -1.315]
+  Gercek sinif   : 1
+  Plaintext logit: 3.4514  [aralik OK]
+  Plaintext pred : 1
+  [1] Sifreleme        : 157.41 ms
+  [2] EvalMult+Rescale : 40.65 ms
+  [3] Rotasyon toplami : 591.70 ms
+  [4] Bias ekleme      : 3.92 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 30184.69 ms
+  [7] Sifre cozme      : 84.41 ms
+  --------------------------------
+  FHE ham deger   : 1.000000
+  FHE tahmin      : 1  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 31063.20 ms
+
+--- Ornek 22/30 ---
+  Ozellikler     : [0.311, -0.132, 0.649, 0.791]
+  Gercek sinif   : 0
+  Plaintext logit: -5.1929  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 155.61 ms
+  [2] EvalMult+Rescale : 47.11 ms
+  [3] Rotasyon toplami : 832.39 ms
+  [4] Bias ekleme      : 4.16 ms  (Level: 1)
+  [5] Level hizalama   : 0.13 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 28831.06 ms
+  [7] Sifre cozme      : 72.78 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 29943.54 ms
+
+--- Ornek 23/30 ---
+  Ozellikler     : [-1.022, 0.789, -1.227, -1.052]
+  Gercek sinif   : 1
+  Plaintext logit: 3.2168  [aralik OK]
+  Plaintext pred : 1
+  [1] Sifreleme        : 149.21 ms
+  [2] EvalMult+Rescale : 54.13 ms
+  [3] Rotasyon toplami : 869.27 ms
+  [4] Bias ekleme      : 4.18 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 35679.19 ms
+  [7] Sifre cozme      : 50.11 ms
+  --------------------------------
+  FHE ham deger   : 1.000000
+  FHE tahmin      : 1  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 36806.53 ms
+
+--- Ornek 24/30 ---
+  Ozellikler     : [0.674, -0.592, 1.047, 1.186]
+  Gercek sinif   : 0
+  Plaintext logit: -7.3759  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 153.23 ms
+  [2] EvalMult+Rescale : 48.47 ms
+  [3] Rotasyon toplami : 678.80 ms
+  [4] Bias ekleme      : 4.23 ms  (Level: 1)
+  [5] Level hizalama   : 0.13 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 27983.05 ms
+  [7] Sifre cozme      : 48.12 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 28916.34 ms
+
+--- Ornek 25/30 ---
+  Ozellikler     : [2.492, 1.710, 1.502, 1.054]
+  Gercek sinif   : 0
+  Plaintext logit: -7.0870  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 149.76 ms
+  [2] EvalMult+Rescale : 46.64 ms
+  [3] Rotasyon toplami : 698.81 ms
+  [4] Bias ekleme      : 4.49 ms  (Level: 1)
+  [5] Level hizalama   : 0.19 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 27470.11 ms
+  [7] Sifre cozme      : 33.42 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 28403.74 ms
+
+--- Ornek 26/30 ---
+  Ozellikler     : [1.038, -0.132, 0.820, 1.449]
+  Gercek sinif   : 0
+  Plaintext logit: -7.2297  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 155.27 ms
+  [2] EvalMult+Rescale : 43.39 ms
+  [3] Rotasyon toplami : 662.21 ms
+  [4] Bias ekleme      : 4.31 ms  (Level: 1)
+  [5] Level hizalama   : 0.14 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 27097.93 ms
+  [7] Sifre cozme      : 42.51 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 28006.11 ms
+
+--- Ornek 27/30 ---
+  Ozellikler     : [1.038, -1.283, 1.161, 0.791]
+  Gercek sinif   : 0
+  Plaintext logit: -8.1397  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 162.81 ms
+  [2] EvalMult+Rescale : 43.59 ms
+  [3] Rotasyon toplami : 635.89 ms
+  [4] Bias ekleme      : 3.90 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 26610.87 ms
+  [7] Sifre cozme      : 48.02 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 27505.51 ms
+
+--- Ornek 28/30 ---
+  Ozellikler     : [1.159, 0.328, 1.218, 1.449]
+  Gercek sinif   : 0
+  Plaintext logit: -7.4799  [aralik OK]
+  Plaintext pred : 0
+  [1] Sifreleme        : 147.47 ms
+  [2] EvalMult+Rescale : 43.35 ms
+  [3] Rotasyon toplami : 622.22 ms
+  [4] Bias ekleme      : 4.44 ms  (Level: 1)
+  [5] Level hizalama   : 0.12 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 26152.51 ms
+  [7] Sifre cozme      : 42.78 ms
+  --------------------------------
+  FHE ham deger   : 0.000000
+  FHE tahmin      : 0  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 27013.19 ms
+
+--- Ornek 29/30 ---
+  Ozellikler     : [-1.264, -0.132, -1.340, -1.184]
+  Gercek sinif   : 1
+  Plaintext logit: 2.7764  [aralik OK]
+  Plaintext pred : 1
+  [1] Sifreleme        : 150.85 ms
+  [2] EvalMult+Rescale : 51.95 ms
+  [3] Rotasyon toplami : 725.21 ms
+  [4] Bias ekleme      : 4.45 ms  (Level: 1)
+  [5] Level hizalama   : 0.13 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 29373.50 ms
+  [7] Sifre cozme      : 52.15 ms
+  --------------------------------
+  FHE ham deger   : 1.000000
+  FHE tahmin      : 1  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 30358.51 ms
+
+--- Ornek 30/30 ---
+  Ozellikler     : [-1.264, 0.098, -1.227, -1.315]
+  Gercek sinif   : 1
+  Plaintext logit: 3.0581  [aralik OK]
+  Plaintext pred : 1
+  [1] Sifreleme        : 152.73 ms
+  [2] EvalMult+Rescale : 58.92 ms
+  [3] Rotasyon toplami : 721.07 ms
+  [4] Bias ekleme      : 4.25 ms  (Level: 1)
+  [5] Level hizalama   : 0.13 ms  (Level: 21/21)
+  [6] EvalFuncBootstrap: 28284.83 ms
+  [7] Sifre cozme      : 56.96 ms
+  --------------------------------
+  FHE ham deger   : 1.000000
+  FHE tahmin      : 1  [OK]  (gercek etikete gore)
+  Duz metin uyumu : [OK]
+  Ornek suresi    : 29279.18 ms
+
+========================================
+  HESAPLAMA PROFILI  (30 ornek toplam)
+========================================
+  Anahtar kurulum (toplam) : 24887.73 ms
+    -- Key uretimi         : 931.32 ms
+    -- Bootstrap key       : 11681.41 ms
+    -- Baglam uretimi      : 386.74 ms
+    -- FBTS kurulumu       : 10498.23 ms
+    -- Rotasyon anahtari   : 1390.03 ms
+  --------------------------------
+  Sifreli cikarim (toplam) : 833458.44 ms
+    -- Sifreleme           : 4564.94 ms
+    -- EvalMult + Rescale  : 1365.46 ms
+    -- Rotasyon toplami    : 19509.89 ms
+    -- Bias ekleme         : 127.64 ms
+    -- Level hizalama      : 3.83 ms
+    -- EvalFuncBootstrap   : 806457.60 ms
+    -- Sifre cozme         : 1420.00 ms
+  --------------------------------
+  Ornek basi ortalama      : 27781.95 ms
+  Bootstrap orani          : 96.76 %
+  ================================
+  SONUC (gercek etikete gore): 30/30  Dogruluk: 100.00 %
+  FHE ile duz metin tahmini uyumu: 30/30
+========================================
+

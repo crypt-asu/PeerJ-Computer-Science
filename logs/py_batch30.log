@@ -1,0 +1,267 @@
+[*] Iris veriseti yükleniyor ve model eğitiliyor...
+[✓] Model Eğitildi. Train acc: 1.0000, Test acc: 1.0000
+
+======================================================================
+  BLEACH + Bootstrapping: Batch Paketleme ile Optimize FHE
+======================================================================
+
+[ADIM 0] FHE Engine (bootstrap destekli) başlatılıyor...
+  → Secret key üretiliyor...
+  → Public key üretiliyor...
+  → Relinearization key üretiliyor...
+  → Conjugation key üretiliyor...
+  → Lossy Bootstrap key üretiliyor (bu biraz sürebilir)...
+  → Bootstrap key hazır. Süre: 69.47 sn
+
+[✓] Tüm anahtarlar hazır. Toplam kurulum süresi: 73.06 sn
+    Slot sayısı: 32768
+    Maksimum level: 26
+
+======================================================================
+  Paketleme: 30 örnek × 4 özellik
+  Toplam kullanılan slot: 120 / 32768
+  Şifreleme sayısı: 4 ct (önceki: 120 ct)
+======================================================================
+
+[ADIM 1] Batch şifreleme...
+  → 4 ciphertext ile 30 örnek şifrelendi.
+  → Şifreleme süresi: 1.06 sn
+
+[ADIM 2] Şifreli wx + b hesaplanıyor (tüm örnekler paralel)...
+  → Level (wx+b sonrası): 25
+  → wx + b süresi: 0.92 sn
+
+[ADIM 3] Normalizasyon (bootstrap öncesi, tüm örnekler paralel)...
+  → Level (normalize sonrası): 24
+  → [K1] Bootstrap girdisi max |z/20| (plaintext) = 0.5581  (sınır: 1.0)
+
+[ADIM 4] Bootstrap (tek seferlik, tüm örnekler)...
+  Mevcut level: 24
+  → Yeni level: 13  (süre: 30.53 sn)
+  → Chebyshev polinom (INTT dahil) süresi: 6.16 sn
+
+[ADIM 5] Şifre çözme (tek decrypt, tüm örnekler)...
+  → Şifre çözme süresi: 0.16 sn
+  → Şifreli çıkarım toplam süresi (şifrelemeden şifre çözmeye): 39.16 sn
+
+======================================================================
+  Sonuçlar
+======================================================================
+
+  Örnek 1/30
+    Özellikler: [0.311, -0.592, 0.535, 0.001]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: -0.119127
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 2/30
+    Özellikler: [-0.174, 1.710, -1.170, -1.184]
+    Gerçek sınıf: 1  |  Plaintext tahmin: 1
+    FHE ham değer: 1.141933
+    FHE tahmin: 1 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 3/30
+    Özellikler: [2.250, -1.053, 1.786, 1.449]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: -0.054661
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 4/30
+    Özellikler: [0.190, -0.362, 0.422, 0.396]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: -0.117799
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 5/30
+    Özellikler: [1.159, -0.592, 0.592, 0.264]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: -0.009591
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 6/30
+    Özellikler: [-0.537, 0.789, -1.283, -1.052]
+    Gerçek sınıf: 1  |  Plaintext tahmin: 1
+    FHE ham değer: 1.111602
+    FHE tahmin: 1 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 7/30
+    Özellikler: [-0.295, -0.362, -0.090, 0.133]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: -0.090798
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 8/30
+    Özellikler: [1.280, 0.098, 0.763, 1.449]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: 0.074072
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 9/30
+    Özellikler: [0.432, -1.974, 0.422, 0.396]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: 0.048808
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 10/30
+    Özellikler: [-0.053, -0.823, 0.081, 0.001]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: -0.141333
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 11/30
+    Özellikler: [0.796, 0.328, 0.763, 1.054]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: -0.005449
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 12/30
+    Özellikler: [-1.264, -0.132, -1.340, -1.447]
+    Gerçek sınıf: 1  |  Plaintext tahmin: 1
+    FHE ham değer: 1.133781
+    FHE tahmin: 1 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 13/30
+    Özellikler: [-0.416, 1.019, -1.397, -1.315]
+    Gerçek sınıf: 1  |  Plaintext tahmin: 1
+    FHE ham değer: 1.142009
+    FHE tahmin: 1 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 14/30
+    Özellikler: [-1.143, 0.098, -1.283, -1.447]
+    Gerçek sınıf: 1  |  Plaintext tahmin: 1
+    FHE ham değer: 1.135761
+    FHE tahmin: 1 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 15/30
+    Özellikler: [-0.901, 1.710, -1.283, -1.184]
+    Gerçek sınıf: 1  |  Plaintext tahmin: 1
+    FHE ham değer: 1.110421
+    FHE tahmin: 1 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 16/30
+    Özellikler: [0.553, 0.559, 0.535, 0.527]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: -0.133284
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 17/30
+    Özellikler: [0.796, -0.132, 1.161, 1.317]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: 0.077812
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 18/30
+    Özellikler: [-0.295, -1.283, 0.081, -0.131]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: -0.142004
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 19/30
+    Özellikler: [-0.174, -0.592, 0.422, 0.133]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: -0.139026
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 20/30
+    Özellikler: [0.675, -0.592, 1.047, 1.317]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: 0.078206
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 21/30
+    Özellikler: [-1.385, 0.328, -1.227, -1.315]
+    Gerçek sınıf: 1  |  Plaintext tahmin: 1
+    FHE ham değer: 1.141136
+    FHE tahmin: 1 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 22/30
+    Özellikler: [0.311, -0.132, 0.649, 0.791]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: -0.053321
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 23/30
+    Özellikler: [-1.022, 0.789, -1.227, -1.052]
+    Gerçek sınıf: 1  |  Plaintext tahmin: 1
+    FHE ham değer: 1.135196
+    FHE tahmin: 1 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 24/30
+    Özellikler: [0.675, -0.592, 1.047, 1.186]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: 0.077994
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 25/30
+    Özellikler: [2.492, 1.710, 1.502, 1.054]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: 0.073509
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 26/30
+    Özellikler: [1.038, -0.132, 0.820, 1.449]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: 0.076342
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 27/30
+    Özellikler: [1.038, -1.283, 1.161, 0.791]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: 0.067020
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 28/30
+    Özellikler: [1.159, 0.328, 1.217, 1.449]
+    Gerçek sınıf: 0  |  Plaintext tahmin: 0
+    FHE ham değer: 0.078401
+    FHE tahmin: 0 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 29/30
+    Özellikler: [-1.264, -0.132, -1.340, -1.184]
+    Gerçek sınıf: 1  |  Plaintext tahmin: 1
+    FHE ham değer: 1.108093
+    FHE tahmin: 1 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+  Örnek 30/30
+    Özellikler: [-1.264, 0.098, -1.227, -1.315]
+    Gerçek sınıf: 1  |  Plaintext tahmin: 1
+    FHE ham değer: 1.127895
+    FHE tahmin: 1 ✓  (gerçek etikete göre)
+    Düz metin tahminiyle uyum: ✓
+
+======================================================================
+  SONUÇ (gerçek etikete göre): 30/30 doğru tahmin
+  Doğruluk (gerçek etikete göre): 100.0%
+  FHE ile düz metin tahmini uyumu: 30/30
+======================================================================
+
+[✓] TÜM ŞİFRELİ TAHMİNLER DOĞRU! SIMD bootstrapping başarılı.

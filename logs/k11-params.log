@@ -1,0 +1,6 @@
+ring_dim=8192 security_level_param=HEStd_NotSet depth=23 towers_Q=24 log2Q_bits=1082 towers_QP=31 log2QP_bits=1502 num_large_digits=3 secret_key_dist=SPARSE_TERNARY (SPARSE_TERNARY=SPARSE_TERNARY) std_dev=3.19
+tower bit sizes: 46 46 45 46 45 46 45 46 45 46 45 46 45 46 45 46 45 46 45 46 45 46 45 46
+QP extra tower bit sizes: 60 60 60 60 60 60 60
+ring_dim=65536 security_level_param=HEStd_128_classic depth=23 towers_Q=24 log2Q_bits=1081 towers_QP=31 log2QP_bits=1501 num_large_digits=3 secret_key_dist=SPARSE_TERNARY (SPARSE_TERNARY=SPARSE_TERNARY) std_dev=3.19
+tower bit sizes: 46 46 45 46 45 46 45 46 45 46 45 46 45 46 45 46 45 46 45 46 45 46 45 46
+QP extra tower bit sizes: 60 60 60 60 60 60 60

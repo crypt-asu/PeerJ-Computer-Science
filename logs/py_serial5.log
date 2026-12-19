@@ -1,0 +1,90 @@
+[*] Iris veriseti yükleniyor ve model eğitiliyor...
+[✓] Model Eğitildi. Train acc: 1.0000, Test acc: 1.0000
+
+======================================================================
+  Bootstrapping: Gerçek FHE Iris Sınıflandırma
+======================================================================
+
+[ADIM 0] FHE Engine (bootstrap destekli) başlatılıyor...
+  → Secret key üretiliyor...
+  → Public key üretiliyor...
+  → Relinearization key üretiliyor...
+  → Conjugation key üretiliyor...
+  → Lossy Bootstrap key üretiliyor (bu biraz sürebilir)...
+  → Bootstrap key hazır. Süre: 68.57 sn
+
+[✓] Tüm anahtarlar hazır. Toplam kurulum süresi: 72.08 sn
+    Slot sayısı: 32768
+    Maksimum level: 26
+
+======================================================================
+  5 test örneği üzerinde şifreli tahmin
+======================================================================
+
+--- Örnek 1/5 ---
+  Özellikler: [0.311, -0.592, 0.535, 0.001]
+  Gerçek sınıf: 0  |  Plaintext tahmin: 0
+  Level (wx+b sonrası): 25
+  Level (normalize sonrası): 24
+  [K1] Bootstrap girdisi |z/20| (plaintext) = 0.2165  (sınır: 1.0)
+  [BOOTSTRAP] Seviye yenileniyor (Mevcut Seviye: 24)...
+  [BOOTSTRAP] Yeni level: 13  (süre: 29.68 sn)
+  FHE ham değer: -0.119127
+  FHE tahmin: 0 ✓ (gerçek etikete göre)  (süre: 38.36 sn)
+  Düz metin tahminiyle uyum: ✓
+
+--- Örnek 2/5 ---
+  Özellikler: [-0.174, 1.710, -1.170, -1.184]
+  Gerçek sınıf: 1  |  Plaintext tahmin: 1
+  Level (wx+b sonrası): 25
+  Level (normalize sonrası): 24
+  [K1] Bootstrap girdisi |z/20| (plaintext) = 0.1770  (sınır: 1.0)
+  [BOOTSTRAP] Seviye yenileniyor (Mevcut Seviye: 24)...
+  [BOOTSTRAP] Yeni level: 13  (süre: 29.40 sn)
+  FHE ham değer: 1.141932
+  FHE tahmin: 1 ✓ (gerçek etikete göre)  (süre: 37.20 sn)
+  Düz metin tahminiyle uyum: ✓
+
+--- Örnek 3/5 ---
+  Özellikler: [2.250, -1.053, 1.786, 1.449]
+  Gerçek sınıf: 0  |  Plaintext tahmin: 0
+  Level (wx+b sonrası): 25
+  Level (normalize sonrası): 24
+  [K1] Bootstrap girdisi |z/20| (plaintext) = 0.5581  (sınır: 1.0)
+  [BOOTSTRAP] Seviye yenileniyor (Mevcut Seviye: 24)...
+  [BOOTSTRAP] Yeni level: 13  (süre: 29.56 sn)
+  FHE ham değer: -0.054661
+  FHE tahmin: 0 ✓ (gerçek etikete göre)  (süre: 37.33 sn)
+  Düz metin tahminiyle uyum: ✓
+
+--- Örnek 4/5 ---
+  Özellikler: [0.190, -0.362, 0.422, 0.396]
+  Gerçek sınıf: 0  |  Plaintext tahmin: 0
+  Level (wx+b sonrası): 25
+  Level (normalize sonrası): 24
+  [K1] Bootstrap girdisi |z/20| (plaintext) = 0.2176  (sınır: 1.0)
+  [BOOTSTRAP] Seviye yenileniyor (Mevcut Seviye: 24)...
+  [BOOTSTRAP] Yeni level: 13  (süre: 29.50 sn)
+  FHE ham değer: -0.117799
+  FHE tahmin: 0 ✓ (gerçek etikete göre)  (süre: 37.29 sn)
+  Düz metin tahminiyle uyum: ✓
+
+--- Örnek 5/5 ---
+  Özellikler: [1.159, -0.592, 0.592, 0.264]
+  Gerçek sınıf: 0  |  Plaintext tahmin: 0
+  Level (wx+b sonrası): 25
+  Level (normalize sonrası): 24
+  [K1] Bootstrap girdisi |z/20| (plaintext) = 0.2846  (sınır: 1.0)
+  [BOOTSTRAP] Seviye yenileniyor (Mevcut Seviye: 24)...
+  [BOOTSTRAP] Yeni level: 13  (süre: 29.00 sn)
+  FHE ham değer: -0.009595
+  FHE tahmin: 0 ✓ (gerçek etikete göre)  (süre: 36.83 sn)
+  Düz metin tahminiyle uyum: ✓
+
+======================================================================
+  SONUÇ (gerçek etikete göre): 5/5 doğru tahmin
+  Doğruluk (gerçek etikete göre): 100.0%
+  FHE ile düz metin tahmini uyumu: 5/5
+======================================================================
+
+[✓] TÜM ŞİFRELİ TAHMİNLER DOĞRU! Bootstrapping başarılı.
