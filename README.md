@@ -1,7 +1,12 @@
 # LUT-based functional bootstrapping versus Chebyshev polynomial approximation in CKKS: homomorphic logistic regression
 
 Supplementary code, logs and notebook for the PeerJ Computer Science article of the same title
-(A. Dumlu, B. A. Ersoy; manuscript 140228).
+(manuscript 140228).
+
+**Authors:** Asuman DUMLU, Bayram Ali ERSOY  
+**Affiliation:** Department of Mathematics, Yıldız Technical University, Istanbul, Turkey  
+**Corresponding author:** Asuman DUMLU, asumandumlu0@gmail.com  
+**Journal:** PeerJ Computer Science (under review)
 
 The study compares **two specific implementations** of the step function of a logistic-regression
 classifier under CKKS on the Iris binary task (Iris setosa vs. the rest):
@@ -11,6 +16,30 @@ classifier under CKKS on the Iris binary task (Iris setosa vs. the rest):
 
 Library, language, ring dimension, security setting and packing differ between the two; the experiments
 do not isolate the effect of the activation method (see the manuscript).
+
+## Dataset and plaintext model
+
+**Dataset:** Iris (UCI Machine Learning Repository, https://archive.ics.uci.edu/dataset/53/iris), loaded at run time with
+`sklearn.datasets.load_iris()`; no data file is needed. It has 150 samples and four features (sepal length, sepal width,
+petal length, petal width, in cm). The three-class problem is binarised: *Iris setosa* has label 1, all other samples label 0.
+
+**Preprocessing and training** (as in the manuscript): all 150 samples are standardised with `StandardScaler`
+(fitted on the full dataset before the split, so the test samples contribute to the standardisation statistics), then split
+80/20 (`random_state=42`). A `LogisticRegression` (`random_state=42`, library defaults) is trained on the training part; its weights
+and bias are the fixed model parameters used by all encrypted pipelines. Train and test accuracy are both 1.0000 (30 test samples).
+The numerical weights and bias are listed in the manuscript.
+
+## Encrypted inference pipeline
+
+Each implementation evaluates the step function of the logit `w·x + b` on encrypted data without decrypting intermediate values.
+The two activation methods are:
+
+* **Chebyshev (Python / `desilofhe`):** the logit is scaled by 1/20, passed through a lossy bootstrap, then a degree-15
+  Chebyshev polynomial approximating the step function is evaluated; the decrypted output is a real number that is rounded.
+* **LUT (C++ / OpenFHE fork):** the step function is evaluated inside the bootstrapping (`EvalFuncBootstrap`) as a look-up
+  table with plaintext modulus p = 32; the decrypted output is a binary value.
+
+The exact steps, levels and parameters of each variant are in the manuscript and in the source files.
 
 ## Contents
 
@@ -77,4 +106,28 @@ The 13 source files in `python/` and `cpp/` were extracted from the notebook cel
 
 * The model is a small logistic regression on four features; no larger dataset was evaluated.
 * The security parameters of `desilofhe` are not exposed by its API and are not verified (see the manuscript).
-* No license file is included yet; add one before publishing if you want to define the terms of reuse.
+* No license file is included in this repository yet.
+
+## Citation
+
+If you use this code, please cite the accompanying article:
+
+> Dumlu, A. and Ersoy, B. A. LUT-Based Functional Bootstrapping versus Chebyshev Polynomial Approximation in CKKS:
+> Homomorphic Logistic Regression. *PeerJ Computer Science* (under review; manuscript 140228).
+
+## Use of artificial intelligence
+
+The authors used Claude Sonnet (Anthropic; https://claude.ai) for English-language grammar correction and manuscript editing,
+and for assistance in the development and debugging of the Python and C++ source code. All scientific content, experimental
+design, and conclusions are entirely the authors' own.
+
+## Third-party components
+
+* **OpenFHE fork `sec-ckks`** (`third_party/sec-ckks-main.zip`): contains the OpenFHE BSD 2-Clause license
+  (`sec-ckks-main/LICENSE` inside the archive).
+* **`desilofhe` 1.13.0**: subject to the terms of its provider, DESILO Inc. (https://pypi.org/project/desilofhe/).
+* **Iris dataset**: UCI Machine Learning Repository, also distributed with scikit-learn.
+
+## Contact
+
+Questions about the code: asumandumlu0@gmail.com.
