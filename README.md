@@ -45,10 +45,10 @@ The exact steps, levels and parameters of each variant are in the manuscript and
 
 | Path | What it is |
 |---|---|
-| `PeerJ_CKKS_RunPod_final.ipynb` | Complete notebook: installs dependencies, writes every source file, builds the OpenFHE fork, runs all experiments. It is stored **without cell outputs**; run it (see below) and save it with outputs. |
+| `PeerJ_CKKS_RunPod_final.ipynb` | Complete notebook: installs dependencies, writes every source file, builds the OpenFHE fork, runs all experiments. It is stored **without cell outputs**; the outputs of the executed run are provided as the log files in `logs/` (see the table below). |
 | `python/` | The 7 Python scripts written by the notebook (`py_serial5.py`, `py_batch5.py`, `py_serial30.py`, `py_batch30.py`, `k14_degree_scale.py`, `k16_cheb_sweep.py`, `analyse_K16.py`). |
 | `cpp/` | The 6 C++ programs written by the notebook (`rr-simd5.cpp`, `rr-serial5.cpp`, `rr-simd30.cpp`, `rr-serial30.cpp`, `k16-lut-sweep.cpp`, `k11-params.cpp`). They are built inside the OpenFHE fork, in `src/pke/examples/`. |
-| `third_party/sec-ckks-main.zip` | The OpenFHE fork used (SHA-256 `23c57e8a28188e95819c55cfae86e54b1e551e453f8f6f3f78d075016622f223`). The archive does not contain the git submodules; the notebook clones them (cereal, google-benchmark, google-test) and prints their commit ids. |
+| `third_party/sec-ckks-main.zip` | The OpenFHE fork used (SHA-256 `23c57e8a28188e95819c55cfae86e54b1e551e453f8f6f3f78d075016622f223`). The archive does not contain the git submodules; the notebook clones them (cereal, google-benchmark, google-test) and prints their commit ids; the ids of the executed run are in `logs/submodule_commits.txt`. |
 | `logs/` | Logs of the runs reported in the manuscript (see the table below). The programs print in Turkish. |
 | `MANIFEST_sha256.txt` | SHA-256 of every file in this repository except itself. |
 | `requirements.txt` | Python dependencies (`desilofhe` pinned to 1.13.0). |
@@ -96,11 +96,18 @@ Each configuration is executed once; timings are wall-clock times of that execut
 | `analyse_K16.log` | output of `python/analyse_K16.py` on the two sweep logs | Decision-Boundary Sweep |
 | `k11-params.log` | realised OpenFHE parameters (ring dimension, moduli, key distribution) for n = 8192 and n = 65536 | cryptographic-parameter table |
 | `environment.txt`, `threads.txt` | pod description and thread settings (252 CPUs visible, `OMP_NUM_THREADS` unset) | experimental-environment table |
+| `pip_versions.txt` | versions of `desilofhe`, `numpy`, `scikit-learn` and `scipy` installed for the run | experimental-environment table |
+| `submodule_commits.txt` | full commit ids of the three submodules fetched for the build (cereal, google-benchmark, google-test) | experimental-environment table |
+| `cmake.log` | output of the CMake configuration step of the OpenFHE build (compiler, `WITH_OPENMP: ON`) | experimental-environment table |
 
 ## Provenance of the sources
 
 The 13 source files in `python/` and `cpp/` were extracted from the notebook cells and are byte-identical
 (SHA-256 compared) to the files that produced the logs; the hashes are in `MANIFEST_sha256.txt`.
+
+`logs/pip_versions.txt` and `logs/submodule_commits.txt` contain the lines printed by the notebook cells that install the
+Python dependencies (`pip list`) and that fetch the submodules, copied unchanged from the output of the executed notebook.
+`logs/cmake.log` is the CMake configuration output written during the build of the same run.
 
 ## Not covered
 
